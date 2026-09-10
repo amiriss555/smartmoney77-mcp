@@ -4,7 +4,7 @@ Public, no-login MCP server that turns personal-finance questions into exact num
 
 Endpoint: `https://smartmoney77.com/mcp` · Transport: Streamable HTTP · Auth: none · Version 0.6.1 · 14 tools
 
-[![amiriss555/smartmoney77-mcp MCP server](https://glama.ai/mcp/servers/amiriss555/smartmoney77-mcp/badges/score.svg)](https://glama.ai/mcp/servers/amiriss555/smartmoney77-mcp)
+[![amiriss555/smartmoney77-mcp MCP server](https://glama.ai/mcp/servers/amiriss555/smartmoney77-mcp/badges/score.svg)](https://glama.ai/mcp/servers/amiriss555/smartmoney77-mcp) [![M8ven Live Monitored](https://m8ven.ai/badge/mcp/amiriss555-smartmoney77-mcp-vtbi7h?variant=verified)](https://m8ven.ai/mcp/amiriss555-smartmoney77-mcp-vtbi7h)
 
 ---
 
