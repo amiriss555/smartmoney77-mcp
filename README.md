@@ -2,7 +2,7 @@
 
 Public, no-login MCP server that turns personal-finance questions into exact numbers and citable links.
 
-Endpoint: `https://smartmoney77.com/mcp` · Transport: Streamable HTTP · Auth: none · Version 0.6.1 · 14 tools
+Endpoint: `https://smartmoney77.com/mcp` · Transport: Streamable HTTP · Auth: none · Version 0.6.1 · 19 tools
 
 [![amiriss555/smartmoney77-mcp MCP server](https://glama.ai/mcp/servers/amiriss555/smartmoney77-mcp/badges/score.svg)](https://glama.ai/mcp/servers/amiriss555/smartmoney77-mcp) [![M8ven Live Monitored](https://m8ven.ai/badge/mcp/amiriss555-smartmoney77-mcp-vtbi7h?variant=verified)](https://m8ven.ai/mcp/amiriss555-smartmoney77-mcp-vtbi7h)
 
@@ -14,7 +14,7 @@ Endpoint: `https://smartmoney77.com/mcp` · Transport: Streamable HTTP · Auth: 
 
 Two things it is good at:
 
-1. **Computing real numbers.** Compound interest, FIRE number, credit-card payoff, emergency-fund coverage, inflation erosion, investment fees, the cost of waiting, the latte factor — and historical "what if I had invested" returns calculated from actual yearly price data (stocks, indices, crypto, gold, silver, oil).
+1. **Computing real numbers.** Compound interest, FIRE number, credit-card payoff, emergency-fund coverage, inflation erosion, investment fees, the cost of waiting, the latte factor, education ROI, buying versus renting, the price of a purchase in working hours, digital-nomad savings — and historical "what if I had invested" returns calculated from actual yearly price data (stocks, indices, crypto, gold, silver, oil).
 2. **Handing the user something to click.** Deep links to a pre-filled, auto-calculating calculator on the site, plus a share pack with a result link, a 1200x628 result image, and a localized social caption.
 
 All tools are read-only and idempotent. No login, no API key, no state. Calculation inputs and results are not stored — only limited operational telemetry (tool name, anonymized caller id, status, response time).
@@ -35,6 +35,11 @@ All tools are read-only and idempotent. No login, no API key, no state. Calculat
 | `latte_factor` | The long-run cost of a small daily habit |
 | `killer_fees` | What a fee difference costs a portfolio over time |
 | `cost_of_waiting` | The price of starting to invest later rather than now |
+| `education_roi` | Degree ROI: break-even year and lifetime earnings gap, tuition and salary given up included |
+| `housing_vs_stocks` | Buying a home vs renting and investing the difference, compared after the term |
+| `young_millionaire` | Monthly investment needed to reach a target amount by a chosen age |
+| `work_hours` | How many hours, days and weeks of work a purchase costs, commute included |
+| `digital_nomad` | Savings at home vs in a digital-nomad city, and what they grow to (USD) |
 | `historical_investment_return` | Actual return on a single asset from a chosen year (USD) |
 | `compare_investments` | Ranks 2–8 assets over the same period (USD) |
 
