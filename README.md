@@ -2,7 +2,7 @@
 
 Public, no-login MCP server that turns personal-finance questions into exact numbers and citable links.
 
-Endpoint: `https://smartmoney77.com/mcp` · Transport: Streamable HTTP · Auth: none · Version 0.6.1 · 19 tools
+Endpoint: `https://smartmoney77.com/mcp` · Transport: Streamable HTTP · Auth: none · Version 0.7.0 · 19 tools
 
 [![amiriss555/smartmoney77-mcp MCP server](https://glama.ai/mcp/servers/amiriss555/smartmoney77-mcp/badges/score.svg)](https://glama.ai/mcp/servers/amiriss555/smartmoney77-mcp) [![M8ven Live Monitored](https://m8ven.ai/badge/mcp/amiriss555-smartmoney77-mcp-vtbi7h?variant=verified)](https://m8ven.ai/mcp/amiriss555-smartmoney77-mcp-vtbi7h)
 
@@ -84,7 +84,7 @@ Results are educational and are not financial advice.
 
 - Site: https://smartmoney77.com
 - MCP documentation and example calls: https://smartmoney77.com/en/mcp
-- Glama connector: https://glama.ai/mcp/connectors/com.smartmoney77/smart-money77
+- Glama connector: https://glama.ai/mcp/connectors/com.smartmoney77/financial-calculators
 
 ## About this repository
 

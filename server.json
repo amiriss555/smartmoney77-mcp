@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "com.smartmoney77/smartmoney77",
-  "title": "SmartMoney77",
-  "description": "Public, no-login financial calculators as MCP tools: compound interest, FIRE, debt payoff, inflation, fees, plus historical \"what if I had invested\" returns and deep links in 6 languages.",
-  "version": "0.6.1",
+  "name": "com.smartmoney77/financial-calculators",
+  "title": "SmartMoney77 Financial Calculators",
+  "description": "Financial calculators over MCP: compound interest, FIRE, buy vs rent, education ROI, past returns",
+  "version": "0.7.0",
   "websiteUrl": "https://smartmoney77.com",
   "repository": {
     "url": "https://github.com/amiriss555/smartmoney77-mcp",
